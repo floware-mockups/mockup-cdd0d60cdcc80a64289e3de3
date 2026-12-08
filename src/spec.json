@@ -1,0 +1,281 @@
+{
+  "title": "Agenda degli eventi culturali",
+  "description": "Gestione degli eventi della biblioteca, delle iscrizioni e dei posti disponibili.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-eventi",
+      "title": "Calendario eventi",
+      "description": "Eventi culturali e disponibilità dei posti nelle prossime settimane.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "74"
+        },
+        {
+          "label": "Iscrizioni ricevute",
+          "value": "86"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Luogo",
+        "Posti rimasti"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "17:00",
+          "Storie tra le nuvole",
+          "Sala Lumo",
+          "12"
+        ],
+        [
+          "13/05/2026",
+          "18:30",
+          "Cerchio di lettura Vela",
+          "Sala Nubi",
+          "4"
+        ],
+        [
+          "15/05/2026",
+          "16:00",
+          "Laboratorio di segnalibri",
+          "Spazio Ramo",
+          "9"
+        ],
+        [
+          "16/05/2026",
+          "10:30",
+          "Racconti in famiglia",
+          "Sala Lumo",
+          "15"
+        ],
+        [
+          "18/05/2026",
+          "17:30",
+          "Poesia in ascolto",
+          "Sala Nubi",
+          "7"
+        ],
+        [
+          "20/05/2026",
+          "16:30",
+          "Piccoli illustratori",
+          "Spazio Ramo",
+          "10"
+        ],
+        [
+          "22/05/2026",
+          "18:00",
+          "Incontro con autori immaginari",
+          "Sala Lumo",
+          "6"
+        ],
+        [
+          "24/05/2026",
+          "11:00",
+          "Musica e parole",
+          "Sala Nubi",
+          "11"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Luogo",
+        "Posti rimasti"
+      ]
+    },
+    {
+      "id": "iscrizioni-eventi",
+      "title": "Iscrizioni",
+      "description": "Iscrizioni registrate per gli eventi in calendario.",
+      "metrics": [
+        {
+          "label": "Iscrizioni totali",
+          "value": "86"
+        },
+        {
+          "label": "Da confermare",
+          "value": "5"
+        },
+        {
+          "label": "Confermate",
+          "value": "81"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Partecipante",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "17:00",
+          "Storie tra le nuvole",
+          "Nima Lumo",
+          "Confermata"
+        ],
+        [
+          "12/05/2026",
+          "17:00",
+          "Storie tra le nuvole",
+          "Tavi Nubi",
+          "Confermata"
+        ],
+        [
+          "13/05/2026",
+          "18:30",
+          "Cerchio di lettura Vela",
+          "Mira Ramo",
+          "Confermata"
+        ],
+        [
+          "13/05/2026",
+          "18:30",
+          "Cerchio di lettura Vela",
+          "Salo Lumo",
+          "Da confermare"
+        ],
+        [
+          "15/05/2026",
+          "16:00",
+          "Laboratorio di segnalibri",
+          "Vena Nubi",
+          "Confermata"
+        ],
+        [
+          "16/05/2026",
+          "10:30",
+          "Racconti in famiglia",
+          "Liri Vela",
+          "Confermata"
+        ],
+        [
+          "18/05/2026",
+          "17:30",
+          "Poesia in ascolto",
+          "Nori Ramo",
+          "Confermata"
+        ],
+        [
+          "20/05/2026",
+          "16:30",
+          "Piccoli illustratori",
+          "Tesa Lumo",
+          "Da confermare"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Partecipante",
+        "Stato"
+      ]
+    },
+    {
+      "id": "spazi-e-capienze",
+      "title": "Spazi e capienze",
+      "description": "Disponibilità delle sale in relazione agli appuntamenti programmati.",
+      "metrics": [
+        {
+          "label": "Spazi attivi",
+          "value": "3"
+        },
+        {
+          "label": "Capienza complessiva",
+          "value": "58"
+        },
+        {
+          "label": "Eventi assegnati",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Luogo",
+        "Posti rimasti"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "17:00",
+          "Storie tra le nuvole",
+          "Sala Lumo",
+          "12"
+        ],
+        [
+          "13/05/2026",
+          "18:30",
+          "Cerchio di lettura Vela",
+          "Sala Nubi",
+          "4"
+        ],
+        [
+          "15/05/2026",
+          "16:00",
+          "Laboratorio di segnalibri",
+          "Spazio Ramo",
+          "9"
+        ],
+        [
+          "16/05/2026",
+          "10:30",
+          "Racconti in famiglia",
+          "Sala Lumo",
+          "15"
+        ],
+        [
+          "18/05/2026",
+          "17:30",
+          "Poesia in ascolto",
+          "Sala Nubi",
+          "7"
+        ],
+        [
+          "20/05/2026",
+          "16:30",
+          "Piccoli illustratori",
+          "Spazio Ramo",
+          "10"
+        ],
+        [
+          "22/05/2026",
+          "18:00",
+          "Incontro con autori immaginari",
+          "Sala Lumo",
+          "6"
+        ],
+        [
+          "24/05/2026",
+          "11:00",
+          "Musica e parole",
+          "Sala Nubi",
+          "11"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Luogo",
+        "Posti rimasti"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
